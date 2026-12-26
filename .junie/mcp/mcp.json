@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/chairizamuttaqin/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/chairizamuttaqin/Development/wpu-course/belajar-sama-pak-dhika/belajar-php/livewireku/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
